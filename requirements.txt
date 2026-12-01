@@ -1,4 +1,4 @@
 --only-binary=:all:
-numpy==2.2.6
+numpy>=2.3.2
 Pillow==11.3.0
-PyYAML==6.0.2
+PyYAML>=6.0.3
